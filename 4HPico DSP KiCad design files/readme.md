@@ -11,3 +11,4 @@ Added panel .stl file for 3D printing in /Panels. No plans to do a panel PCB at 
 
 April 13/2026 - added 4HPico KiCad files V1.0. Boards fabbed and tested, working OK with jumper to connect middle and bottom GND planes.
 
+July 26/2026 - add panel files provided by Tal Shoshani **untested but look OK**

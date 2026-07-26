@@ -8,3 +8,5 @@ Panel .stl file for 3D printing in /Panel. No plans to do a panel PCB at this po
 
 July 2/2026 - added 4HPico KiCad files V1.0. Boards fabbed and tested, working OK.
 
+July 26/2026 - add panel files provided by Tal Shoshani **untested but look OK**
+
